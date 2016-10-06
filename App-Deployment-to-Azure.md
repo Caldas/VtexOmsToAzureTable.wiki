@@ -9,7 +9,7 @@ The deployment use Azure Resource Management (ARM) template to create the infras
 
 When you clicks over the button "Deploy to Azure", we will have to sign in to your Azure Account, if you don't have it please access this link [Azure Account Creation](https://github.com/vtex/VtexInsights/wiki/Azure-Account-Creation)
 
-![](documents/images/Deploy 1.png)
+![](https://raw.githubusercontent.com/vtex/VtexOmsToAzureTable/master/wiki/images/Deploy 1.png)
 
 Form parameters:
 - Directory: Choose the Account Directory, if you have more than one
@@ -27,13 +27,13 @@ After filling up all the fields click on "next"
 
 At this screen you will see all the resources that will be create in your subscription, just click in deploy to star the operation.
 
-![](documents/images/Deploy 2.png)
+![](https://raw.githubusercontent.com/vtex/VtexOmsToAzureTable/master/wiki/images/Deploy 2.png)
 
 ## Step Three: Process following up 
 
 This is an information step where you can check the resource being deployed. 
 
-![](documents/images/Deploy 3.png)
+![](https://raw.githubusercontent.com/vtex/VtexOmsToAzureTable/master/wiki/images/Deploy 3.png)
 
 Wait until you can to see as the last item the link "Manage your resources", as showed in the picture above.
 
@@ -41,4 +41,4 @@ Wait until you can to see as the last item the link "Manage your resources", as 
 
 Click at the link "Manage your resources", this will open Microsoft Azure Portal with listing all the resources that was created.
 
-![](documents/images/AzureResources.png)
+![](https://raw.githubusercontent.com/vtex/VtexOmsToAzureTable/master/wiki/images/AzureResources.png)
