@@ -5,17 +5,17 @@ There are several ways to get a Azure Account, the simplest way to start using A
 
 ## Step one
 Access the following url: https://azure.microsoft.com/en-us/free/ 
-![](documents/images/Azure 1.png)
+![](https://raw.githubusercontent.com/vtex/VtexOmsToAzureTable/master/wiki/images/Azure 1.png)
 
 Clicks over the button "Start Now"
 
 ## Step two
-![](documents/images/Azure 2.png)
+![](https://raw.githubusercontent.com/vtex/VtexOmsToAzureTable/master/wiki/images/Azure 2.png)
 
 Enter with your Microsoft account, if you don't have one you can create clicking over the botton link "Sign Up Now"  
 
 ## Step Three
-![](documents/images/Azure 3.png)
+![](https://raw.githubusercontent.com/vtex/VtexOmsToAzureTable/master/wiki/images/Azure 3.png)
 
 After the login, will have to validate that you are not a bot.
 
@@ -30,7 +30,7 @@ The code that less than a minute to be delivered, include it on the new field an
 If the code is right, a new form will became available to add the credit card information.
 
 ## Step Four
-![](documents/images/Azure 4.png)
+![](https://raw.githubusercontent.com/vtex/VtexOmsToAzureTable/master/wiki/images/Azure 4.png)
 
 Please enter valid credit card information for identity verification purposes only. Your credit card will not be charged for this offer unless you explicitly remove the spending limit.
 
